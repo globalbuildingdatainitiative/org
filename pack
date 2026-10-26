@@ -1,1 +1,1 @@
-{"clock":2,"ops":[{"kind":"change-labels","author":"1800314c7e3474313bf1184d93e3d23ebdc7a0d7","time":1793022716,"data":{"add":["status:backlog"],"remove":null}}]}
+{"clock":3,"ops":[{"kind":"set-meta","author":"1800314c7e3474313bf1184d93e3d23ebdc7a0d7","time":1793022716,"data":{"meta":{"git-board:globalbuildingdatainitiative/2:assignee":"","git-board:globalbuildingdatainitiative/2:prio":"","git-board:globalbuildingdatainitiative/2:status":"backlog"},"target":"0a3fced034f83c9cde2a679dcd052558e7f1c7d8:0"}}]}
