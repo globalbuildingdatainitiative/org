@@ -1,1 +1,1 @@
-{"clock":2,"ops":[{"kind":"set-meta","author":"1800314c7e3474313bf1184d93e3d23ebdc7a0d7","time":1793022715,"data":{"meta":{"git-board:globalbuildingdatainitiative/2:assignee":"","git-board:globalbuildingdatainitiative/2:prio":""},"target":"a8d00b4ef3dfd292932d10f6c6c0c10d199d202f:0"}}]}
+{"clock":3,"ops":[{"kind":"change-labels","author":"1800314c7e3474313bf1184d93e3d23ebdc7a0d7","time":1793029340,"data":{"add":["milestone:1a-openbdf-parser"],"remove":null}}]}
