@@ -1,1 +1,1 @@
-{"clock":75,"ops":[{"kind":"seen","author":"f6cdd4c7bf32f26bbdfdb2736eeb1b04f55eed81","time":1793029324,"data":{"issue":"2c115223597f64de4986d3d76dc6d4a9684422ca","field":"body","value":"See 2 additional sheets in shared Excel template"}}]}
+{"clock":76,"ops":[{"kind":"seen","author":"f6cdd4c7bf32f26bbdfdb2736eeb1b04f55eed81","time":1793029324,"data":{"issue":"e1e358f57ed723ff8cd8c44ca901b863c741fb9e","field":"comment:6417671037","value":"@sphamba ok to go with multiple fields if it is better for the db."}}]}
