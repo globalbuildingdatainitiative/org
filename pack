@@ -1,1 +1,1 @@
-{"clock":2,"ops":[{"kind":"set-meta","author":"1800314c7e3474313bf1184d93e3d23ebdc7a0d7","time":1793022715,"data":{"meta":{"git-board:globalbuildingdatainitiative/2:assignee":"cy-len","git-board:globalbuildingdatainitiative/2:prio":""},"target":"d9d300d92ddb58413fcc811aa035d1b703e689eb:0"}}]}
+{"clock":3,"ops":[{"kind":"set-meta","author":"1800314c7e3474313bf1184d93e3d23ebdc7a0d7","time":1793029341,"data":{"meta":{"git-board:globalbuildingdatainitiative/2:milestone":""},"target":"d9d300d92ddb58413fcc811aa035d1b703e689eb:0"}}]}
